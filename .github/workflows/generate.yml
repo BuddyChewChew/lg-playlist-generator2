@@ -1,4 +1,3 @@
-
 on:
   schedule:
     # Every 4 hours
